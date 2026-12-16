@@ -377,3 +377,10 @@ Commit messages **must** use the [Conventional Commits](https://www.conventional
 - You also need to recompile bootstrap zip for the new package name. Check [building bootstrap](https://github.com/termux/termux-packages/wiki/For-maintainers#build-bootstrap-archives), [here](https://github.com/termux/termux-app/issues/1983) and [here](https://github.com/termux/termux-app/issues/2081#issuecomment-865280111).
 - Currently, not all plugins use `TermuxConstants` from `termux-shared` library and have hardcoded `com.termux` values and will need to be manually patched.
 - If forking termux plugins, check [Forking and Local Development](https://github.com/termux/termux-app/wiki/Termux-Libraries#forking-and-local-development) for info on how to use termux libraries for plugins.
+
+## Elemental Terminal
+
+Terminal propia de Elemental OS para Android: motor Ghostty (libghostty-vt),
+gráficos Kitty y Sixel (imágenes y video en la terminal), cursor animado,
+temas verdes hacker y entrada directa a Arch Linux. Compilación en GitHub
+Actions, APK armeabi-v7a para el realme C11 2021 (RMX3231).
