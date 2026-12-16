@@ -14,3 +14,10 @@ Diseño 1: cristal verde translúcido, **fondo negro** (elección del usuario, 2
 - Mismo paquete com.termux: compatibilidad total con los 8 complementos
   (API, Boot, Widget, Styling, Float, Tasker, X11, GUI).
 - Compilación solo en GitHub Actions; APK armeabi-v7a para el realme C11 2021.
+
+## Interfaces intercambiables
+
+La interfaz se puede cambiar cuando se quiera desde Ajustes > Interfaz,
+sin recompilar: los 4 diseños vienen incluidos como temas completos
+(1 cristal verde fondo negro, 2 minimalista, 3 cyberpunk, 4 circuito vivo),
+con colores, paneles y barra propios, y se aplican al instante.
